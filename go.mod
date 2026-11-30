@@ -1,3 +1,4 @@
+// Deprecated: use github.com/rdkcentral/wrpzap instead.
 module github.com/xmidt-org/wrpzap
 
 go 1.23.1
